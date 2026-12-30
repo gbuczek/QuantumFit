@@ -80,3 +80,5 @@ cd quantum-fit-admin  && npm run build     # genera dist/
   `/app/uploads` (el `WORKDIR` del Dockerfile del backend).
 - La landing consume la API **desde el navegador** (client-side `fetch`), no desde el server. Por
   eso su build en Vercel no depende de que el backend esté online.
+
+- Rebuild de produccion 30/12/2026 para aplicar las variables de entorno del dominio definitivo.
