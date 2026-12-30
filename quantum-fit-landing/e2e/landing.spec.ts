@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 const LANDING_URL = "https://quantum-fit-landing-production.up.railway.app";
 const ADMIN_URL = "https://quantum-fit-admin-production.up.railway.app";
-const API_URL = "https://quantum-fit-backend-production.up.railway.app/api";
+const API_URL = "https://api.quantumfit.com.ar/api";
 
 test.describe("Quantum Fit Landing", () => {
 
